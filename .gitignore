@@ -1,0 +1,7 @@
+nimcache/
+*.exe
+*.o
+*.obj
+*.dll
+*.so
+*.dylib
